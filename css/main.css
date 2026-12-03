@@ -67,7 +67,7 @@ section[id] { scroll-margin-top: var(--header-h); }
   margin: 0; padding: 0; list-style: none;
   font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase;
 }
-.nav-links a { color: #2E3B34; text-decoration: none; }
+.nav-links a { display: inline-block; white-space: nowrap; color: #2E3B34; text-decoration: none; }
 .nav-links a:hover { color: var(--ink); }
 .nav-links a.btn-nav {
   color: var(--ink); background: var(--brass); padding: 12px 22px; border-radius: 2px; font-weight: 500;
@@ -161,7 +161,6 @@ a.show:hover img, a.show:focus-visible img { transform: translateY(-4px); box-sh
   margin: 0; font-family: var(--serif); font-weight: 500; color: var(--on-forest);
   font-size: clamp(44px, 5.5vw, 72px); line-height: 1.02;
 }
-.contact-intro h2 em { font-style: italic; color: var(--brass-hover); }
 .contact-intro p { margin: 0; font-size: 21px; line-height: 1.6; font-weight: 300; color: var(--on-forest-soft); }
 .contact-form {
   flex: 1.3 1 460px; display: flex; flex-direction: column; gap: 22px;
@@ -209,7 +208,8 @@ a.show:hover img, a.show:focus-visible img { transform: translateY(-4px); box-sh
   .site-header { position: static; }
   section[id] { scroll-margin-top: 0; }
   .site-nav { justify-content: center; }
-  .nav-links { justify-content: center; gap: 10px 20px; font-size: 13px; }
+  .nav-links { justify-content: center; gap: 12px 20px; font-size: 13px; }
+  .nav-links li:last-child { flex-basis: 100%; display: flex; justify-content: center; margin-top: 4px; }
   .banner-inner { padding: 80px 20px 90px; }
   .section { padding-top: 72px; padding-bottom: 72px; }
   .contact-inner { padding-top: 72px; padding-bottom: 72px; }
