@@ -2,9 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="theme-color" content="#0642a3"/>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F7F5EF">
 <title>Walport Productions</title>
 <meta name="description" content="Walport Productions - Tony Award winning producers and investors in theatre on Broadway, in the West End and on tour across the US and UK."/>
 <link rel="canonical" href="https://walportproductions.com/">
@@ -16,809 +15,440 @@
 <meta property="og:image" content="https://walportproductions.com/images/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
-<!-- main styling file  -->
-<link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap">
+<link rel="stylesheet" href="css/main.css">
 
-<script type="text/javascript" src="https://cdn.emailjs.com/sdk/2.3.2/email.min.js"></script>
-<script type="text/javascript">
-    (function(){
-       emailjs.init("user_QwtIhYFl3Z0ePe3jIfCuo");
-    })();
-</script>
-<script type="text/javascript">
-    var service_id = "default_service";
-    var template_id = "template_j6KeASyu";
-    window.onload = function() {
-        document.getElementById('actual-contact-form').addEventListener('submit', function(event) {
-            event.preventDefault();
-            $('#submit-button').prop("disabled",true);
-            emailjs.sendForm(service_id, template_id, this).then(() => {
-                $('#actual-contact-form').trigger("reset");
-                $('#thanks-message').css("display","initial");
-                $('#submit-button').prop("disabled",false);
-            });
-        });
-    }
-</script>
-
+<script src="https://cdn.emailjs.com/sdk/2.3.2/email.min.js"></script>
 </head>
-<body data-spy="scroll" data-target=".scrolly" data-offset="50">
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-
-<!--Preloader-->
-<div class="loader">
-	<div class="loader-inner">
-		<div class="spinner multicolor">
-			<div class="spinner-container container1">
-				<div class="circle1"></div>
-				<div class="circle2"></div>
-				<div class="circle3"></div>
-				<div class="circle4"></div>
-			</div>
-			<div class="spinner-container container2">
-				<div class="circle1"></div>
-				<div class="circle2"></div>
-				<div class="circle3"></div>
-				<div class="circle4"></div>
-			</div>
-		</div>
-	</div>
-</div>
-<!-- Preloader ends-->
-<div class="wrapper">
-
-<!-- Main-Navigation -->
-<header id="main-navigation">
-   <div id="navigation">
-      <div class="container">
-         <div class="row">
-            <div class="col-md-12">
-               <nav class="navbar navbar-default">
-                  <div class="navbar-header">
-                     <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#fixed-collapse-navbar" aria-expanded="true">
-                       <span class="icon-bar top-bar"></span>
-                       <span class="icon-bar middle-bar"></span>
-                       <span class="icon-bar bottom-bar"></span>
-                     </button>
-                     <a class="navbar-brand" href="index.html">
-                        <img src="images/wp_black.png" alt="logo" class="scrolled-logo">
-                     </a>
-                  </div>
-                  <div id="fixed-collapse-navbar" class="navbar-collapse collapse navbar-right scrolly">
-                     <ul class="nav navbar-nav">
-                        <li>
-                           <a class="scrollings" href="#team">Team</a>
-                        </li>
-                        <li>
-                           <a href="#our-portfolio" class="scrollings">Productions</a>
-                        </li>
-                        <li>
-                           <a href="#our-investments" class="scrollings">Investments</a>
-                        </li>
-                        <li>
-                           <a href="#contact-form" class="scrollings">Contact Us</a>
-                        </li>
-                     </ul>
-                  </div>
-               </nav>
-            </div>
-         </div>
-      </div>
-   </div>
+<!-- Header -->
+<header class="site-header">
+  <nav class="container site-nav" aria-label="Main">
+    <a class="brand" href="index.html"><img src="images/wp_dark_large.png" alt="Walport Productions" width="92" height="42"></a>
+    <ul class="nav-links">
+      <li><a href="#team">Team</a></li>
+      <li><a href="#our-portfolio">Productions</a></li>
+      <li><a href="#our-investments">Investments</a></li>
+      <li><a class="btn-nav" href="#contact-form">Contact Us</a></li>
+    </ul>
+  </nav>
 </header>
-<!-- Main-Navigation ends -->
 
-<!--Main Slider-->
-<div id="revo_main_wrapper" class="rev_slider_wrapper fullwidthbanner-container text-center" style="background-color: black;">
-    <div id="banner-main" class="rev_slider fullwidthabanner no-navigation" style="display:none;" data-version="5.0.7">
-        <ul>
-            <!-- SLIDE  -->
-            <li class="mobile_switcher" data-index="rs-17" data-transition="fade" data-slotamount="default" data-easein="Power3.easeInOut" data-easeout="Power3.easeInOut" data-masterspeed="1000">
-                <!-- MAIN IMAGE -->
-                <img src="images/wp_logo_white_space_mobile.png" alt="" data-bgposition="center center" class="rev-slidebg" data-bgparallax="10"  data-no-retina>
-                <img src="images/wp_logo_white_space.png" alt="" data-bgposition="center center" class="rev-slidebg" data-bgparallax="10"  data-no-retina>
-            </li>
-        </ul>
+<main id="main">
+
+  <!-- Banner -->
+  <section class="banner" aria-label="Walport Productions">
+    <div class="banner-inner">
+      <img src="images/wp_white_large.png" alt="Walport Productions" width="500" height="228">
     </div>
-</div>
-<!--Main Slider ends -->
+  </section>
 
-<!--Team 02 Slider-->
-<section id="team" style="padding-top: 40px;">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="intro-text center wow fadeInUp">
-                    <span class="heading-title bottom25">Behind the shows</span>
-                    <h2 class="darkcolor text-capitalize bottom10">Who We Are</h2>
-                    <h3 class="bottom40">Tony Award winning producers working on productions in the US and UK.</h3>
-                </div>
-            </div>
-        </div>
-        <div class="row">
-            <div id="team-slider" class="swiper-container">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <div class="team-slide">
-                            <div class="team-photo equalheight">
-                                <img alt="image" src="images/carol.png">
-                            </div>
-                            <div class="team-text equalheight">
-                                <h3>Carol Walport</h3>
-                                <span>co-founder</span>
-                                <p class="top20 bottom20">Carol grew up in Florida before moving to New York almost a decade ago.  She has a particular soft spot for experimental comedy and spends her days managing products at Google.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="team-slide">
-                            <div class="team-photo equalheight">
-                                <img alt="image" src="images/robert.png">
-                            </div>
-                            <div class="team-text equalheight">
-                                <h3>Robert Walport</h3>
-                                <span>co-founder</span>
-                                <p class="top20 bottom20">An Englishman in New York. Robert has a background in financial and media technology and when not in theatres is currently a Full Time Dad to Tommy and Zoe!</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <!-- Team -->
+  <section id="team" class="section section-light" aria-labelledby="team-h">
+    <div class="container container-narrow team-wrap">
+      <div class="section-head-center">
+        <p class="eyebrow">Behind the shows</p>
+        <h2 id="team-h" class="heading">Who We Are</h2>
+        <p class="lead">Tony Award winning producers working on productions in the US and UK.</p>
+      </div>
+      <div class="team-grid">
+        <article class="member">
+          <img src="images/carol.png" alt="Carol Walport" width="180" height="220" loading="lazy">
+          <div class="member-text">
+            <h3>Carol Walport</h3>
+            <span class="role">co-founder</span>
+            <p>Carol grew up in Florida before moving to New York almost a decade ago. She has a particular soft spot for experimental comedy and spends her days managing products at Google.</p>
+          </div>
+        </article>
+        <article class="member">
+          <img src="images/robert.png" alt="Robert Walport" width="180" height="220" loading="lazy">
+          <div class="member-text">
+            <h3>Robert Walport</h3>
+            <span class="role">co-founder</span>
+            <p>An Englishman in New York. Robert has a background in financial and media technology and when not in theatres is currently a Full Time Dad to Tommy and Zoe!</p>
+          </div>
+        </article>
+      </div>
     </div>
-</section>
-<!--Team 02 Slider ends-->
+  </section>
 
-<!--GAllery Grid-->
-<section id="our-portfolio">
-   <div class="container-fluid">
-      <div class="row bgdefault">
-         <div class="col-md-2 col-sm-1"></div>
-         <div class="col-md-8 col-sm-10">
-            <div class="intro-text center padding_half wow fadeInUp">
-               <h2 class="whitecolor">Our Productions</h2>
-            </div>
-         </div>
-         <div class="col-md-2 col-sm-1"></div>
+  <!-- Productions -->
+  <section id="our-portfolio" class="section section-sage" aria-labelledby="prod-h">
+    <div class="container shows-wrap">
+      <div class="section-head-center">
+        <span class="rule" aria-hidden="true"></span>
+        <h2 id="prod-h" class="heading">Our Productions</h2>
       </div>
-      <div class="row">
-         <div id="nospace-grid" class="cbp">
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/charlie.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://charliethemusical.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Charlie and the Chocolate Factory</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/jackandthebeanstalk.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://tuckshopuk.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Jack and the Beanstalk</a></h3>
-                  <p>London</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/LegallyBlonde.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://legallyblondeshow.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Legally Blonde - The Musical</a></h3>
-                  <p>U.K. Tour & West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/twostrangers.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://twostrangersmusical.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Two Strangers</a></h3>
-                  <p>Broadway & U.S. Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/Spamalot.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://spamalotthemusical.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Monty Python's Spamalot</a></h3>
-                  <p>U.S. Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/dianamixtape.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://thedianamixtape.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>The Diana Mixtape</a></h3>
-                  <p>U.K. Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/stereophonic.webp">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://stereophonicplay.co.uk/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Stereophonic</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/mincemeat.png">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://www.operationbroadway.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Operation Mincemeat</a></h3>
-                  <p>Broadway & U.S. Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/hereandnow.jpeg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://thestepsmusical.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Here & Now</a></h3>
-                  <p>U.K. Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/suffs.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://suffsmusical.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Suffs</a></h3>
-                  <p>Broadway, U.S. Tour & Public Theater</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/openingnight.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://openingnightmusical.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Opening Night</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/gutenberg.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                    <ul class="social white bottom40">
-                       <li><a target="_blank" href="https://gutenbergbway.com/"><i class="fa fa-external-link"></i></a></li>
-                    </ul>
-                  <h3 class="bottom20"><a>Gutenberg!</a></h3>
-                  <p>Broadway</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/achristmascarol.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>A Christmas Carol</a></h3>
-                  <p>Broadway & US Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/curtains.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Curtains</a></h3>
-                  <p>UK Tour & West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/clean_comedy.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://www.zach-zimmerman.com/welcome"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Clean Comedy</a></h3>
-                  <p>Off Broadway & Edinburgh Festival</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/overheardatjoes.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Overheard at Joe's</a></h3>
-                  <p>Off Broadway</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/once_on_this_island.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Once On This Island</a></h3>
-                  <p>Broadway</p>
-               </div>
-            </div>
-         </div>
-      </div>
-   </div>
-</section>
-<!--Gallery Grid ends-->
-
-<section id="our-investments">
-   <div class="container-fluid">
-      <div class="row bgdefault">
-         <div class="col-md-2 col-sm-1"></div>
-         <div class="col-md-8 col-sm-10">
-            <div class="intro-text center padding_half wow fadeInUp">
-               <h2 class="whitecolor">Our Investments</h2>
-               <h3>We invest in shows that both delight us artistically and make sense financially. You can read more about our investment experience in <a href="https://investinbroadway.com/" target="_blank">our guide to investing</a>.</h3>
-            </div>
-         </div>
-         <div class="col-md-2 col-sm-1"></div>
-      </div>
-      <div class="row bgdefault">
-         <div id="nospace-grid2" class="cbp">
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/hamnet.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="http://hamnetonstage.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Hamnet</a></h3>
-                  <p>UK &amp; Ireland Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/history.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://historytheplay.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>History</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/in-pieces.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://www.inpiecesmusical.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>In Pieces</a></h3>
-                  <p>Off West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/flyyoufools.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://southwarkplayhouse.co.uk/productions/fly-you-fools/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Fly, You Fools!</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/highsociety.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://highsocietymusical.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>High Society</a></h3>
-                  <p>West End & U.K. Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/lambs.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://silenceofthelambsplay.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Silence of the Lambs</a></h3>
-                  <p>UK Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/kinkyboots.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://kinkybootslondon.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Kinky Boots</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/boywind.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://sohoplace.org/shows/the-boy-who-harnessed-the-wind/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>The Boy Who Harnessed the Wind</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/accgw.png">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://www.mischiefcomedy.com/whats-on/christmas-carol-goes-wrong/tour/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Christmas Carol Goes Wrong</a></h3>
-                  <p>West End, UK Tour, L.A.</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/godot.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://godotbroadway.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Waiting for Godot</a></h3>
-                  <p>Broadway</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/spies.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://www.mischiefcomedy.com/whats-on/the-comedy-about-spies/london/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>The Comedy About Spies</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/sosingle.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://whyamisosingle.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Why Am I So Single?</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/starlight.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://www.starlightexpresslondon.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Starlight Express</a></h3>
-                  <p>London</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/cake.jpeg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://nimaxtheatres.com/shows/cake/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Cake</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/thenotebook.jpeg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://notebookmusical.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>The Notebook</a></h3>
-                  <p>Broadway & US Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/unbelievable.jpeg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Unbelievable</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/peterpangoeswrong.jpeg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://pangoeswrongbway.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Peter Pan Goes Wrong</a></h3>
-                  <p>Broadway & US Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/identical.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://www.identicalmusical.co.uk/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Identical</a></h3>
-                  <p>UK Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/caroline.jpeg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://amzn.to/3K0cMti"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Caroline or Change</a></h3>
-                  <p>Cast Recording</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/six.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://sixonbroadway.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>Six - The Musical</a></h3>
-                  <p>Broadway & US Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/company.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Company</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/rockofages.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Rock of Ages</a></h3>
-                  <p>UK Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/fame.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Fame</a></h3>
-                  <p>UK Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/jungle.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://www.youngvic.org/whats-on/the-jungle-west-end"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>The Jungle</a></h3>
-                  <p>West End</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/angels.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Angels in America</a></h3>
-                  <p>Broadway</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/80days.jpg">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <h3 class="bottom20"><a>Around The World In 80 Days</a></h3>
-                  <p>UK Tour</p>
-               </div>
-            </div>
-            <div class="cbp-item">
-               <div class="image">
-                  <img alt="image" src="images/playgoeswrong.png">
-               </div>
-               <div class="overlay center-block whitecolor">
-                  <ul class="social white bottom40">
-                     <li><a target="_blank" href="https://www.broadwaygoeswrong.com/"><i class="fa fa-external-link"></i></a></li>
-                  </ul>
-                  <h3 class="bottom20"><a>The Play That Goes Wrong</a></h3>
-                  <p>Broadway, Off Broadway & US Tour</p>
-               </div>
-            </div>
-         </div>
-      </div>
-   </div>
-</section>
-
-<!--Contact form-->
-<section id="contact-form" class="padding">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-7 col-sm-9 wow">
-                <h3 class="darkcolor text-uppercase bottom20">get in touch with <span class="defaultcolor">Us </span></h3>
-                <p class="heading_space">Interested in learning more? Reach out below!</p>
-            </div>
-        </div>
-        <form id="actual-contact-form" class="contactus wow">
-            <div class="row">
-                <div class="col-md-12 col-sm-12">
-                    <div class="form-group bottom25">
-                        <input name="from_name" class="form-control" type="text" placeholder="your name" required>
-                    </div>
-                </div>
-                <div class="col-md-12 col-sm-12">
-                    <div class="form-group bottom25">
-                        <input name="reply_to" class="form-control" type="email" placeholder="email" required>
-                    </div>
-                </div>
-                <div class="col-md-12 col-sm-12">
-                    <div class="form-group bottom25">
-                        <textarea name="message_html" class="form-control" type="text" placeholder="message"></textarea>
-                    </div>
-                </div>
-                <div class="col-sm-12">
-                    <button id="submit-button" type="submit" class="button defaulthole">Send!</button>
-                    <span id="thanks-message" style="display: none; margin-left: 20px; color: black;">Thanks for your message!</span>
-                </div>
-            </div>
-        </form>
-        <div></div>
+      <ul class="show-grid">
+        <li>
+          <a class="show" href="https://charliethemusical.com/" target="_blank" rel="noopener">
+            <img src="images/charlie.jpg" alt="Charlie and the Chocolate Factory poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Charlie and the Chocolate Factory</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://tuckshopuk.com/" target="_blank" rel="noopener">
+            <img src="images/jackandthebeanstalk.jpg" alt="Jack and the Beanstalk poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Jack and the Beanstalk</span><span class="show-where">London</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://legallyblondeshow.com/" target="_blank" rel="noopener">
+            <img src="images/LegallyBlonde.jpg" alt="Legally Blonde - The Musical poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Legally Blonde - The Musical</span><span class="show-where">U.K. Tour &amp; West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://twostrangersmusical.com/" target="_blank" rel="noopener">
+            <img src="images/twostrangers.jpg" alt="Two Strangers poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Two Strangers</span><span class="show-where">Broadway &amp; U.S. Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://spamalotthemusical.com/" target="_blank" rel="noopener">
+            <img src="images/Spamalot.jpg" alt="Monty Python&#x27;s Spamalot poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Monty Python&#x27;s Spamalot</span><span class="show-where">U.S. Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://thedianamixtape.com/" target="_blank" rel="noopener">
+            <img src="images/dianamixtape.jpg" alt="The Diana Mixtape poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">The Diana Mixtape</span><span class="show-where">U.K. Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://stereophonicplay.co.uk/" target="_blank" rel="noopener">
+            <img src="images/stereophonic.webp" alt="Stereophonic poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Stereophonic</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://www.operationbroadway.com/" target="_blank" rel="noopener">
+            <img src="images/mincemeat.png" alt="Operation Mincemeat poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Operation Mincemeat</span><span class="show-where">Broadway &amp; U.S. Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://thestepsmusical.com/" target="_blank" rel="noopener">
+            <img src="images/hereandnow.jpeg" alt="Here &amp; Now poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Here &amp; Now</span><span class="show-where">U.K. Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://suffsmusical.com/" target="_blank" rel="noopener">
+            <img src="images/suffs.jpg" alt="Suffs poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Suffs</span><span class="show-where">Broadway, U.S. Tour &amp; Public Theater</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://openingnightmusical.com/" target="_blank" rel="noopener">
+            <img src="images/openingnight.jpg" alt="Opening Night poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Opening Night</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://gutenbergbway.com/" target="_blank" rel="noopener">
+            <img src="images/gutenberg.jpg" alt="Gutenberg! poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Gutenberg!</span><span class="show-where">Broadway</span></span>
+          </a>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/achristmascarol.jpg" alt="A Christmas Carol poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">A Christmas Carol</span><span class="show-where">Broadway &amp; US Tour</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/curtains.jpg" alt="Curtains poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Curtains</span><span class="show-where">UK Tour &amp; West End</span></span>
+          </div>
+        </li>
+        <li>
+          <a class="show" href="https://www.zach-zimmerman.com/welcome" target="_blank" rel="noopener">
+            <img src="images/clean_comedy.jpg" alt="Clean Comedy poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Clean Comedy</span><span class="show-where">Off Broadway &amp; Edinburgh Festival</span></span>
+          </a>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/overheardatjoes.jpg" alt="Overheard at Joe&#x27;s poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Overheard at Joe&#x27;s</span><span class="show-where">Off Broadway</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/once_on_this_island.jpg" alt="Once On This Island poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Once On This Island</span><span class="show-where">Broadway</span></span>
+          </div>
+        </li>
+      </ul>
     </div>
-</section>
-<!--Contact form ends-->
+  </section>
 
-
-<!--Footer-->
-<footer class="padding_half" style="background-color: black;">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12 col-sm-12 text-center">
-                <p class="whitecolor top30 wow">Copyright &copy; <span id="copyright-year">2026</span> Walport Productions. All rights reserved.<script>document.getElementById("copyright-year").textContent=new Date().getFullYear();</script></p>
-            </div>
+  <!-- Investments -->
+  <section id="our-investments" class="section section-light" aria-labelledby="inv-h">
+    <div class="container shows-wrap">
+      <div class="invest-head">
+        <div class="invest-intro">
+          <span class="rule" aria-hidden="true"></span>
+          <h2 id="inv-h" class="heading">Our Investments</h2>
+          <p class="lead">We invest in shows that both delight us artistically and make sense financially.</p>
         </div>
+        <a class="guide-card" href="https://investinbroadway.com/" target="_blank" rel="noopener">
+          <span class="guide-title">Our guide to investing</span>
+          <span class="guide-url">investinbroadway.com</span>
+          <span class="btn-gold">Read the guide
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
+      <ul class="show-grid">
+        <li>
+          <a class="show" href="http://hamnetonstage.com/" target="_blank" rel="noopener">
+            <img src="images/hamnet.jpg" alt="Hamnet poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Hamnet</span><span class="show-where">UK &amp; Ireland Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://historytheplay.com/" target="_blank" rel="noopener">
+            <img src="images/history.jpg" alt="History poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">History</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://www.inpiecesmusical.com/" target="_blank" rel="noopener">
+            <img src="images/in-pieces.jpg" alt="In Pieces poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">In Pieces</span><span class="show-where">Off West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://southwarkplayhouse.co.uk/productions/fly-you-fools/" target="_blank" rel="noopener">
+            <img src="images/flyyoufools.jpg" alt="Fly, You Fools! poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Fly, You Fools!</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://highsocietymusical.com/" target="_blank" rel="noopener">
+            <img src="images/highsociety.jpg" alt="High Society poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">High Society</span><span class="show-where">West End &amp; U.K. Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://silenceofthelambsplay.com/" target="_blank" rel="noopener">
+            <img src="images/lambs.jpg" alt="Silence of the Lambs poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Silence of the Lambs</span><span class="show-where">UK Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://kinkybootslondon.com/" target="_blank" rel="noopener">
+            <img src="images/kinkyboots.jpg" alt="Kinky Boots poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Kinky Boots</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://sohoplace.org/shows/the-boy-who-harnessed-the-wind/" target="_blank" rel="noopener">
+            <img src="images/boywind.jpg" alt="The Boy Who Harnessed the Wind poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">The Boy Who Harnessed the Wind</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://www.mischiefcomedy.com/whats-on/christmas-carol-goes-wrong/tour/" target="_blank" rel="noopener">
+            <img src="images/accgw.png" alt="Christmas Carol Goes Wrong poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Christmas Carol Goes Wrong</span><span class="show-where">West End, UK Tour, L.A.</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://godotbroadway.com/" target="_blank" rel="noopener">
+            <img src="images/godot.jpg" alt="Waiting for Godot poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Waiting for Godot</span><span class="show-where">Broadway</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://www.mischiefcomedy.com/whats-on/the-comedy-about-spies/london/" target="_blank" rel="noopener">
+            <img src="images/spies.jpg" alt="The Comedy About Spies poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">The Comedy About Spies</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://whyamisosingle.com/" target="_blank" rel="noopener">
+            <img src="images/sosingle.jpg" alt="Why Am I So Single? poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Why Am I So Single?</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://www.starlightexpresslondon.com/" target="_blank" rel="noopener">
+            <img src="images/starlight.jpg" alt="Starlight Express poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Starlight Express</span><span class="show-where">London</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://nimaxtheatres.com/shows/cake/" target="_blank" rel="noopener">
+            <img src="images/cake.jpeg" alt="Cake poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Cake</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://notebookmusical.com/" target="_blank" rel="noopener">
+            <img src="images/thenotebook.jpeg" alt="The Notebook poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">The Notebook</span><span class="show-where">Broadway &amp; US Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/unbelievable.jpeg" alt="Unbelievable poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Unbelievable</span><span class="show-where">West End</span></span>
+          </div>
+        </li>
+        <li>
+          <a class="show" href="https://pangoeswrongbway.com/" target="_blank" rel="noopener">
+            <img src="images/peterpangoeswrong.jpeg" alt="Peter Pan Goes Wrong poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Peter Pan Goes Wrong</span><span class="show-where">Broadway &amp; US Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://www.identicalmusical.co.uk/" target="_blank" rel="noopener">
+            <img src="images/identical.jpg" alt="Identical poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Identical</span><span class="show-where">UK Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://amzn.to/3K0cMti" target="_blank" rel="noopener">
+            <img src="images/caroline.jpeg" alt="Caroline or Change poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Caroline or Change</span><span class="show-where">Cast Recording</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="show" href="https://sixonbroadway.com/" target="_blank" rel="noopener">
+            <img src="images/six.jpg" alt="Six - The Musical poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Six - The Musical</span><span class="show-where">Broadway &amp; US Tour</span></span>
+          </a>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/company.jpg" alt="Company poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Company</span><span class="show-where">West End</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/rockofages.jpg" alt="Rock of Ages poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Rock of Ages</span><span class="show-where">UK Tour</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/fame.jpg" alt="Fame poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Fame</span><span class="show-where">UK Tour</span></span>
+          </div>
+        </li>
+        <li>
+          <a class="show" href="https://www.youngvic.org/whats-on/the-jungle-west-end" target="_blank" rel="noopener">
+            <img src="images/jungle.jpg" alt="The Jungle poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">The Jungle</span><span class="show-where">West End</span></span>
+          </a>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/angels.jpg" alt="Angels in America poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Angels in America</span><span class="show-where">Broadway</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="show">
+            <img src="images/80days.jpg" alt="Around The World In 80 Days poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">Around The World In 80 Days</span><span class="show-where">UK Tour</span></span>
+          </div>
+        </li>
+        <li>
+          <a class="show" href="https://www.broadwaygoeswrong.com/" target="_blank" rel="noopener">
+            <img src="images/playgoeswrong.png" alt="The Play That Goes Wrong poster" width="500" height="500" loading="lazy" decoding="async">
+            <span class="show-text"><span class="show-title">The Play That Goes Wrong</span><span class="show-where">Broadway, Off Broadway &amp; US Tour</span></span>
+          </a>
+        </li>
+      </ul>
     </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact-form" class="contact" aria-labelledby="contact-h">
+    <div class="container container-narrow contact-inner">
+      <div class="contact-intro">
+        <span class="rule" aria-hidden="true"></span>
+        <h2 id="contact-h">Get in touch with <em>Us</em></h2>
+        <p>Interested in learning more? Reach out below!</p>
+      </div>
+      <form id="actual-contact-form" class="contact-form">
+        <label class="field">Your name
+          <input name="from_name" type="text" autocomplete="name" required>
+        </label>
+        <label class="field">Email
+          <input name="reply_to" type="email" autocomplete="email" required>
+        </label>
+        <label class="field">Message
+          <textarea name="message_html" rows="6"></textarea>
+        </label>
+        <div class="form-actions">
+          <button id="submit-button" class="btn-send" type="submit">Send!</button>
+          <span id="thanks-message" class="form-status" role="status" hidden>Thanks for your message!</span>
+          <span id="error-message" class="form-status" role="alert" hidden>Sorry, your message didn't send. Please try again.</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Copyright © <span id="copyright-year">2026</span> Walport Productions. All rights reserved.</p>
 </footer>
-<!--Footer ends-->
-</div>
 
-<!-- jQuery Files -->
-<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
+<a class="float-contact" href="#contact-form" id="float-contact">
+  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+  Contact Us
+</a>
 
-<!--to view items on reach-->
-<script src="js/jquery.appear.js"></script>
+<script>
+  document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
-<!--Swiper slider-->
-<script src="js/swiper.jquery.min.js"></script>
+  // Contact form: same EmailJS account, service and template as before.
+  (function () {
+    if (!window.emailjs) return;
+    emailjs.init("user_QwtIhYFl3Z0ePe3jIfCuo");
+    var form = document.getElementById('actual-contact-form');
+    var button = document.getElementById('submit-button');
+    var thanks = document.getElementById('thanks-message');
+    var error = document.getElementById('error-message');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      button.disabled = true;
+      thanks.hidden = true;
+      error.hidden = true;
+      emailjs.sendForm("default_service", "template_j6KeASyu", form).then(function () {
+        form.reset();
+        thanks.hidden = false;
+        button.disabled = false;
+      }, function () {
+        error.hidden = false;
+        button.disabled = false;
+      });
+    });
+  })();
 
-<!--Owl slider-->
-<script src="js/owl.carousel.min.js"></script>
-
-<!--number counters-->
-<script src="js/jquery-countTo.js"></script>
-
-<!--equalize the same heights of block-->
-<script src="js/jquery.matchHeight-min.js"></script>
-
-<!--for parallax bgs-->
-<script src="js/parallaxie.js"></script>
-
-<!--for CountDown Timer-->
-<script src="js/dscountdown.min.js"></script>
-
-<!--Open popup fancybox on images-->
-<script src="js/jquery.fancybox.min.js"></script>
-
-<!--Portfolio galleries-->
-<script src="js/jquery.cubeportfolio.min.js"></script>
-
-<!--Progressbar s in circle forms-->
-<script src="js/circle-progress.min.js"></script>
-
-<!--scrollbar on blocks-->
-<script src="js/simplebar.js"></script>
-
-<!-- Type It -->
-<script src="https://cdn.jsdelivr.net/jquery.typeit/4.4.0/typeit.min.js"></script>
-
-<!-- WOW Transitions -->
-<script src="js/wow.min.js"></script>
-
-<!--Revolution SLider-->
-<script src="js/revolution/jquery.themepunch.tools.min.js"></script>
-<script src="js/revolution/jquery.themepunch.revolution.min.js"></script>
-<!-- SLIDER REVOLUTION 5.0 EXTENSIONS  (Load Extensions only on Local File Systems !  The following part can be removed on Server for On Demand Loading) -->
-<script src="js/revolution/extensions/revolution.extension.actions.min.js"></script>
-<script src="js/revolution/extensions/revolution.extension.carousel.min.js"></script>
-<script src="js/revolution/extensions/revolution.extension.kenburn.min.js"></script>
-<script src="js/revolution/extensions/revolution.extension.layeranimation.min.js"></script>
-<script src="js/revolution/extensions/revolution.extension.migration.min.js"></script>
-<script src="js/revolution/extensions/revolution.extension.navigation.min.js"></script>
-<script src="js/revolution/extensions/revolution.extension.parallax.min.js"></script>
-<script src="js/revolution/extensions/revolution.extension.slideanims.min.js"></script>
-<script src="js/revolution/extensions/revolution.extension.video.min.js"></script>
-
-
-<!--Synx scripts-->
-<script src="js/functions.js"></script>
-
+  // Hide the floating "Contact Us" button while the form itself is on screen.
+  (function () {
+    var btn = document.getElementById('float-contact');
+    var target = document.getElementById('contact-form');
+    if (!('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function (entries) {
+      btn.classList.toggle('is-hidden', entries[0].isIntersecting);
+    }, { threshold: 0.15 }).observe(target);
+  })();
+</script>
 </body>
 </html>
